@@ -1,0 +1,122 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>form{
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+          }
+          label{
+              font-size: 40px;
+              font-weight: bold;
+              margin: 20px;
+              color: rgb(33, 32, 31);
+          }
+          input{
+              font-size: 40px;
+              padding: 10px;
+              margin: 20px;
+              color: rgb(52, 51, 49);
+          }
+          button{
+              font-size: 40px;
+              padding: 10px;
+              margin: 20px;
+              background-color: rgb(71, 70, 73);
+              color: rgb(19, 18, 18);
+          }
+          #result{
+              font-size: 20px;
+              font-weight: bold;
+              margin: 10px;
+          }</style>
+          <body>
+           <form action="submit">
+        <label for="principal">Principal:</label>
+        <input type="text" id="principal" name="principal">
+        <br>
+        <label for="rate">Rate:</label>
+        <input type="text" id="rate" name="rate">
+        <br>
+        <label for="duration">Duration:</label>
+        <input type="text" id="duration" name="duration">
+        <br>
+        <button>Click me</button>
+    </form>
+    <p id="result"></p>
+    <script src="start.js"></script>
+</body>
+</html>   -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(116, 110, 110);
+            font-family: Arial, Helvetica, sans-serif;
+            flex-direction: column;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input{
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+        button{
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 5px;
+            background-color: rgb(75, 69, 69);
+            color: white;
+        }
+        label{
+            font-size: 20px;
+        }
+        #list{
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .item{
+            display: flex;
+            gap: 15px;
+            margin: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .checka{
+            text-decoration: line-through;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Todo List</h1>
+    <form action="submit">
+        <label for="name">Enter the task</label>
+        <input type="text" id="name" name="name">
+        <label for="date">Enter the date</label>
+        <input type="datetime-local" id="date" name="date">
+        <button type="submit">Add</button>
+    </form>
+    <div id="list"></div>
+    <script src="start.js"></script>
+</body>
+</html>
